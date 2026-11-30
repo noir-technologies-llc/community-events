@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-30",
   "events": [
     {
       "id": "pbs-blue-thunder-meet-2026",
@@ -542,8 +542,8 @@
       "address": "2301 W Leigh St, Richmond, VA",
       "access": "Public",
       "cost": "",
-      "status": "Check with host",
-      "note": "The listing shows Saturday, November 21, but one line of its description says November 22. Confirm with the chapter before buying tickets.",
+      "status": "Confirmed",
+      "note": "Gala hosted by Iota Sigma Chapter. The chapter's event page now lists Saturday, November 21, 2026 throughout.",
       "source_url": "https://richmondsigmas.org/events/",
       "source_label": "richmondsigmas.org",
       "category": [
@@ -858,8 +858,8 @@
       "access": "Public",
       "cost": "Free",
       "status": "Confirmed",
-      "note": "Monthly virtual hiring event for veterans, transitioning service members and military spouses.",
-      "source_url": "https://virginiaworks.gov/event/workforce-wednesday-virtual-job-fair/2026-11-18/",
+      "note": "Monthly virtual hiring event for veterans, transitioning service members and military spouses. Registration is required; the event site opens five days before.",
+      "source_url": "https://virginiaworks.gov/event/workforce-wednesday-virtual-job-fair/2026-12-16/",
       "source_label": "virginiaworks.gov",
       "category": [
         "Veterans",
@@ -922,7 +922,7 @@
       "access": "Public",
       "cost": "Free",
       "status": "Check with host",
-      "note": "Wreaths are placed on every grave each December. The 2026 time is not posted yet; in past years the ceremony was 9:00 AM with parking at Kings Fork High School and a shuttle.",
+      "note": "Wreaths are placed on every grave each December. The 2026 time is not posted yet; in 2025 the ceremony was 9:00 AM with bus service from Kings Fork High School and no public parking at the cemetery.",
       "source_url": "https://www.dvs.virginia.gov/veteran-cemeteries/state-veteran-cemeteries/suffolk-albert-g-horton-jr-memorial-veterans-cemetery",
       "source_label": "dvs.virginia.gov",
       "category": [
@@ -2428,6 +2428,216 @@
       "org": "Downtown Hampton Development Partnership",
       "region": "Peninsula",
       "start": "2026-12-12",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "d9-dst-nn-good-grief-2026",
+      "title": "Good Grief: Managing the Holiday Blues",
+      "org": "Delta Sigma Theta",
+      "chapter": "Newport News Alumnae Chapter, Physical and Mental Health Committee",
+      "region": "Region-wide",
+      "start": "2026-11-16",
+      "end": "2026-11-16",
+      "time": "7:00 to 8:00 PM",
+      "venue": "Virtual (Zoom)",
+      "address": "Online",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "A conversation on coping with grief and loss during the holiday season. Advance registration through the chapter's Zoom link is required.",
+      "source_url": "https://nnacdst.org/event/good-grief-managing-the-holiday-blues/",
+      "source_label": "nnacdst.org",
+      "category": [
+        "D9"
+      ]
+    },
+    {
+      "id": "city-vb-holiday-lights-2026",
+      "title": "Holiday Lights at the Beach: Opening Night",
+      "org": "BeachEvents Virginia Beach",
+      "chapter": "sponsored by BayPort Credit Union",
+      "region": "Southside",
+      "start": "2026-11-20",
+      "end": "2026-11-20",
+      "time": "Showtimes 5:30, 7:30 and 9:00 PM",
+      "venue": "Boardwalk at 2nd Street",
+      "address": "Enter at 2nd St, exit at 33rd St, Virginia Beach, VA",
+      "access": "Public",
+      "cost": "Tickets through Ticketmaster; $10 fee for drive-up purchase",
+      "status": "Confirmed",
+      "note": "Drive-through light display on the Oceanfront boardwalk, running nightly through December 31. The host notes details are subject to change.",
+      "source_url": "https://beacheventsvb.com/event/holiday-lights-at-the-beach-2026/",
+      "source_label": "beacheventsvb.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-nn-celebration-lights-2026",
+      "title": "Celebration in Lights: Opening Night",
+      "org": "Newport News Parks and Recreation",
+      "chapter": "NlightN Holiday Event Series",
+      "region": "Peninsula",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "time": "5:30 to 10:00 PM",
+      "venue": "Newport News Park",
+      "address": "13560 Jefferson Ave, Newport News, VA",
+      "access": "Public",
+      "cost": "$15 per car Mon to Thu, $20 Fri to Sun, $85 per bus; $12 any night in advance",
+      "status": "Confirmed",
+      "note": "Drive-through holiday light display that opens Thanksgiving night and runs through January 1.",
+      "source_url": "https://www.yahoo.com/news/articles/newport-news-announces-nlightn-holiday-171908392.html",
+      "source_label": "Yahoo News",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-nn-tree-lighting-2026",
+      "title": "Tree Lighting Ceremony with Holiday Drone Show",
+      "org": "Newport News Parks and Recreation",
+      "chapter": "NlightN Holiday Event Series",
+      "region": "Peninsula",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "6:00 to 9:15 PM; tree lit at 6:30 PM",
+      "venue": "City Center at Oyster Point",
+      "address": "700 Town Center Dr, Newport News, VA",
+      "access": "Public",
+      "cost": "Free admission, parking and shuttles",
+      "status": "Confirmed",
+      "note": "The city's annual tree lighting, with a new holiday drone show this year. Lights at the Fountain follows nightly from December 6 to January 1.",
+      "source_url": "https://www.yahoo.com/news/articles/newport-news-announces-nlightn-holiday-171908392.html",
+      "source_label": "Yahoo News",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-henrico-cac-tree-2026",
+      "title": "28th Annual Tree Lighting",
+      "org": "The Cultural Arts Center at Glen Allen",
+      "chapter": "with Henrico County Recreation and Parks",
+      "region": "Richmond",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "4:30 to 6:30 PM",
+      "venue": "Center Field stage, The Cultural Arts Center at Glen Allen",
+      "address": "2880 Mountain Rd, Glen Allen, VA",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Confirmed",
+      "note": "Free family tree lighting with holiday performances. The listing gives an end time of 6:30 PM, while its description says 7:00 PM.",
+      "source_url": "https://richmondfamilymagazine.com/?p=318174",
+      "source_label": "Richmond Family Magazine",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-nn-holiday-frost-2026",
+      "title": "Holiday Frost",
+      "org": "Newport News Parks and Recreation",
+      "chapter": "NlightN Holiday Event Series",
+      "region": "Peninsula",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
+      "time": "5:00 to 8:00 PM",
+      "venue": "Downing-Gross Cultural Arts Center",
+      "address": "2410 Wickham Ave, Newport News, VA",
+      "access": "Public",
+      "cost": "Free; online registration requested",
+      "status": "Confirmed",
+      "note": "",
+      "source_url": "https://www.yahoo.com/news/articles/newport-news-announces-nlightn-holiday-171908392.html",
+      "source_label": "Yahoo News",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-nn-let-it-glow-2026",
+      "title": "Let It Glow",
+      "org": "Newport News Parks and Recreation",
+      "chapter": "NlightN Holiday Event Series",
+      "region": "Peninsula",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "time": "5:00 to 9:00 PM",
+      "venue": "Newport News Opportunity Center",
+      "address": "550 30th St, Newport News, VA",
+      "access": "Public",
+      "cost": "Free admission and parking",
+      "status": "Confirmed",
+      "note": "New holiday special event in the NlightN series.",
+      "source_url": "https://www.yahoo.com/news/articles/newport-news-announces-nlightn-holiday-171908392.html",
+      "source_label": "Yahoo News",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-norfolk-yule-log-2026",
+      "title": "Holiday Yule Log Bonfire & Holiday Marketplace",
+      "org": "Norfolk Festevents",
+      "chapter": "",
+      "region": "Southside",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "12:00 to 8:00 PM",
+      "venue": "Town Point Park",
+      "address": "201 Waterside Dr, Norfolk, VA 23510",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Confirmed",
+      "note": "Annual waterfront holiday market with the lighting of the Yule Log bonfire and visits with Santa.",
+      "source_url": "https://www.visitnorfolk.com/event/holiday-yule-log-bonfire-holiday-marketplace-3",
+      "source_label": "visitnorfolk.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-yorktown-tree-lighting-2026",
+      "title": "Christmas Tree Lighting",
+      "org": "York County",
+      "chapter": "Historic Yorktown",
+      "region": "Peninsula",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "time": "7:30 PM",
+      "venue": "Victory Monument and Riverwalk Landing",
+      "address": "Yorktown, VA",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Part of Historic Yorktown's holiday weekend, listed on the county's 2026 events schedule.",
+      "source_url": "https://www.yorkcounty.gov/DocumentCenter/View/68295/2026-Yorktown-Events-at-a-Glance",
+      "source_label": "yorkcounty.gov",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-yorktown-boat-parade-2026",
+      "title": "Yorktown Lighted Boat Parade",
+      "org": "York County",
+      "chapter": "Historic Yorktown",
+      "region": "Peninsula",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "time": "7:00 PM",
+      "venue": "Yorktown Waterfront",
+      "address": "Yorktown, VA",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Decorated boats parade along the York River waterfront, listed on the county's 2026 events schedule.",
+      "source_url": "https://www.yorkcounty.gov/DocumentCenter/View/68295/2026-Yorktown-Events-at-a-Glance",
+      "source_label": "yorkcounty.gov",
       "category": [
         "City"
       ]
