@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "events": [
     {
       "id": "pbs-blue-thunder-meet-2026",
@@ -747,15 +747,15 @@
       "region": "Richmond",
       "start": "2026-12-07",
       "end": "2026-12-07",
-      "time": "Time not posted yet",
+      "time": "11:00 AM (arrive by 10:45 AM)",
       "venue": "Shrine of Memory, Virginia War Memorial",
       "address": "621 S Belvidere St, Richmond, VA",
       "access": "Public",
       "cost": "Free",
-      "status": "Check with host",
-      "note": "Held each December 7 to honor Virginians killed at Pearl Harbor. The 2026 time is not posted yet (past years: 11:00 AM or 2:00 PM).",
-      "source_url": "https://vawarmemorial.org/events/",
-      "source_label": "vawarmemorial.org",
+      "status": "Confirmed",
+      "note": "Held each December 7 to honor Virginians killed at Pearl Harbor. Keynote by Rear Admiral Chase Patrick, U.S. Navy (Retired); admission and parking are free.",
+      "source_url": "https://realradio804.com/virginia-war-memorial-and-navy-league-to-host-85th-annual-commonwealths-pearl-harbor-day-remembrance-ceremony/",
+      "source_label": "Real Radio 804",
       "category": [
         "Veterans"
       ]
@@ -879,9 +879,9 @@
       "address": "304 N. Turner Rd, Suite N, Chesterfield, VA 23225",
       "access": "Public",
       "cost": "Free",
-      "status": "Check with host",
-      "note": "Monthly series held the third Thursday. The December date follows the pattern but its page is not posted yet.",
-      "source_url": "https://virginiaworks.gov/event/3rd-thursday-hiring-event/2026-11-19/",
+      "status": "Confirmed",
+      "note": "Monthly hiring event held the third Thursday at the Chesterfield Workforce Center.",
+      "source_url": "https://virginiaworks.gov/event/3rd-thursday-hiring-event/2026-12-17/",
       "source_label": "virginiaworks.gov",
       "category": [
         "Careers"
@@ -2640,6 +2640,48 @@
       "source_label": "yorkcounty.gov",
       "category": [
         "City"
+      ]
+    },
+    {
+      "id": "city-nn-mlk-parade-2027",
+      "title": "Dr. Martin Luther King Jr. Parade and March & Andrew Shannon Feeding and Health Fair",
+      "org": "Newport News Parks and Recreation",
+      "chapter": "with New Beech Grove Baptist Church",
+      "region": "Peninsula",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "time": "1:30 to 4:00 PM; line-up 12:30 PM, feeding 2:30 PM",
+      "venue": "Courthouse Way Community Center to New Beech Grove Baptist Church",
+      "address": "14302 Old Courthouse Way to 361 Beechmont Dr, Newport News, VA",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "The parade ends at New Beech Grove Baptist Church, where families receive pre-packaged meals and Sentara Cares offers health screenings. Listed on the Newport News Parks and Recreation calendar.",
+      "source_url": "https://nnparksandrec.org/event/2027-andrew-shannon-dr-martin-luther-king-jr-parade-and-march/",
+      "source_label": "nnparksandrec.org",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "apa-founders-2027",
+      "title": "Alpha Phi Alpha Founders' Day",
+      "org": "Alpha Phi Alpha",
+      "chapter": "All chapters",
+      "region": "Region-wide",
+      "start": "2027-12-04",
+      "end": "2027-12-04",
+      "time": "",
+      "venue": "",
+      "address": "",
+      "access": "Observance",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Founded December 4, 1906, at Cornell University: the first intercollegiate Greek-letter fraternity for Black men.",
+      "source_url": "https://apa1906.net/",
+      "source_label": "apa1906.net",
+      "category": [
+        "D9"
       ]
     }
   ]
