@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "events": [
     {
       "id": "pbs-blue-thunder-meet-2026",
@@ -2682,6 +2682,217 @@
       "source_label": "apa1906.net",
       "category": [
         "D9"
+      ]
+    },
+    {
+      "id": "dst-hac-christmas-party-2026",
+      "title": "Crimson & Cream Christmas Day Party",
+      "org": "Delta Sigma Theta",
+      "chapter": "Hampton Alumnae Chapter",
+      "region": "Peninsula",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "12:00 to 5:00 PM",
+      "venue": "",
+      "address": "1471 Merchant Ln, Hampton, VA 23666",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Holiday party listed on the chapter's ticketing page for Saturday, December 19. Tickets and pricing through the chapter's page.",
+      "source_url": "https://www.zeffy.com/en-US/organizations/hampton-alumnae-chapter-delta-sigma-theta-sorority-inc",
+      "source_label": "Zeffy (Hampton Alumnae Chapter)",
+      "category": [
+        "D9"
+      ]
+    },
+    {
+      "id": "dst-hac-founders-luncheon-2027",
+      "title": "2027 Founders Day Luncheon",
+      "org": "Delta Sigma Theta",
+      "chapter": "Hampton Alumnae Chapter",
+      "region": "Peninsula",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "time": "12:00 to 2:00 PM",
+      "venue": "",
+      "address": "3100 Butternut Dr, Hampton, VA 23666",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "The chapter's Founders Day luncheon, listed on its ticketing page. Confirm with the chapter who may attend.",
+      "source_url": "https://www.zeffy.com/en-US/organizations/hampton-alumnae-chapter-delta-sigma-theta-sorority-inc",
+      "source_label": "Zeffy (Hampton Alumnae Chapter)",
+      "category": [
+        "D9"
+      ]
+    },
+    {
+      "id": "city-chesapeake-falala-2026-12-19",
+      "title": "Fa La La Land at Chesapeake City Hall",
+      "org": "Chesapeake Parks, Recreation and Tourism",
+      "chapter": "",
+      "region": "Southside",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "4:00 to 8:00 PM",
+      "venue": "Chesapeake City Hall",
+      "address": "306 Cedar Road, Chesapeake, VA 23322",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Confirmed",
+      "note": "Free outdoor family event with carolers, face painting, food trucks, stage performances and photos with Santa. The Deck the Hall drive-through lights run nightly at City Hall through January 2.",
+      "source_url": "https://www.visitchesapeake.com/event/fa-la-la-land-at-chesapeake-city-hall/12676/",
+      "source_label": "visitchesapeake.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-norfolk-attucks-kwanzaa-2026",
+      "title": "Saturday Studio: Kwanzaa \"Roots & Rising\" and Holiday Market",
+      "org": "Norfolk Arts",
+      "chapter": "The Gallery at the Attucks",
+      "region": "Southside",
+      "start": "2026-12-19",
+      "end": "2026-12-19",
+      "time": "12:00 to 4:00 PM",
+      "venue": "Attucks Theatre",
+      "address": "1010 Church St, Norfolk, VA",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Confirmed",
+      "note": "Free monthly Saturday Studio with a Kwanzaa theme and a holiday market, open to all ages.",
+      "source_url": "https://norfolkarts.net",
+      "source_label": "norfolkarts.net",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-vb-last-night-2026",
+      "title": "Last Night on the Town",
+      "org": "Central Business District Association",
+      "chapter": "with IMGoing",
+      "region": "Southside",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "time": "Family DJ 7:00 to 9:00 PM; main stage 9:00 PM to midnight",
+      "venue": "Fountain Plaza, Town Center",
+      "address": "Town Center, Virginia Beach, VA",
+      "access": "Public",
+      "cost": "Free; VIP tickets $175 (21 and up)",
+      "status": "Check with host",
+      "note": "Virginia Beach's New Year's Eve celebration at Town Center. The host page calls it the New Year's Eve 2026 event but does not print the date, and its headliner details conflict; confirm the lineup with the host.",
+      "source_url": "https://lastnightonthetown.com/",
+      "source_label": "lastnightonthetown.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "vet-vwm-salute-service-2027",
+      "title": "Salute to Service: Coming Home, The Vietnam War",
+      "org": "Virginia War Memorial Foundation",
+      "chapter": "with the Virginia War Memorial",
+      "region": "Richmond",
+      "start": "2027-04-03",
+      "end": "2027-04-03",
+      "time": "10:00 AM to 6:00 PM",
+      "venue": "Virginia War Memorial",
+      "address": "621 S. Belvidere St, Richmond, VA 23220",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Annual celebration honoring Vietnam War veterans, their immediate families and those who served in support roles, with a wreath laying on the memorial grounds. Registration is open through the host.",
+      "source_url": "https://na.eventscloud.com/website/95103/",
+      "source_label": "Virginia War Memorial Foundation",
+      "category": [
+        "Veterans"
+      ]
+    },
+    {
+      "id": "car-super-tue-2027-12",
+      "title": "Super Tuesday Hiring Event",
+      "org": "Virginia Works",
+      "chapter": "Workforce Center · Hampton",
+      "region": "Peninsula",
+      "start": "2027-12-14",
+      "end": "2027-12-14",
+      "time": "9:00 AM to 12:00 PM",
+      "venue": "Workforce Center · Hampton",
+      "address": "600 Butler Farm Rd, Hampton, VA 23666",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Check with host",
+      "note": "Held the second Tuesday of every month on the published Virginia Works schedule; the employer list is posted closer to the date.",
+      "source_url": "https://virginiaworks.gov/event/super-tuesday-hiring-event/2026-12-08/",
+      "source_label": "virginiaworks.gov",
+      "category": [
+        "Careers"
+      ]
+    },
+    {
+      "id": "car-2nd-wed-pburg-2027-12",
+      "title": "2nd Wednesday Hiring Event",
+      "org": "Virginia Works",
+      "chapter": "Petersburg",
+      "region": "Richmond",
+      "start": "2027-12-08",
+      "end": "2027-12-08",
+      "time": "10:00 AM to 1:00 PM",
+      "venue": "Virginia Community Resource Center",
+      "address": "22 W. Washington St, Petersburg, VA 23803",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Check with host",
+      "note": "Held the second Wednesday of every month on the published Virginia Works schedule.",
+      "source_url": "https://virginiaworks.gov/event/2nd-wednesday-hiring-event-petersburg/2026-12-09/",
+      "source_label": "virginiaworks.gov",
+      "category": [
+        "Careers"
+      ]
+    },
+    {
+      "id": "car-workforce-wed-2027-12",
+      "title": "Workforce Wednesday Virtual Job Fair",
+      "org": "Virginia Works",
+      "chapter": "with the Jobs for Veterans State Grant program",
+      "region": "Region-wide",
+      "start": "2027-12-15",
+      "end": "2027-12-15",
+      "time": "10:00 AM to 2:00 PM",
+      "venue": "Virtual",
+      "address": "Online",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Check with host",
+      "note": "Held the third Wednesday of every month on the published Virginia Works schedule; the employer list is posted closer to the date.",
+      "source_url": "https://virginiaworks.gov/event/workforce-wednesday-virtual-job-fair/2026-11-18/",
+      "source_label": "virginiaworks.gov",
+      "category": [
+        "Veterans",
+        "Careers"
+      ]
+    },
+    {
+      "id": "car-3rd-thu-2027-12",
+      "title": "3rd Thursday Hiring Event",
+      "org": "Virginia Works",
+      "chapter": "Workforce Center · Chesterfield",
+      "region": "Richmond",
+      "start": "2027-12-16",
+      "end": "2027-12-16",
+      "time": "10:00 AM to 1:00 PM",
+      "venue": "Workforce Center · Chesterfield",
+      "address": "304 N. Turner Rd, Suite N, Chesterfield, VA 23225",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Check with host",
+      "note": "Held the third Thursday of every month on the published Virginia Works schedule.",
+      "source_url": "https://virginiaworks.gov/event/3rd-thursday-hiring-event/2026-11-19/",
+      "source_label": "virginiaworks.gov",
+      "category": [
+        "Careers"
       ]
     }
   ]
