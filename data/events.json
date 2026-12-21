@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "events": [
     {
       "id": "pbs-blue-thunder-meet-2026",
@@ -2893,6 +2893,111 @@
       "source_label": "virginiaworks.gov",
       "category": [
         "Careers"
+      ]
+    },
+    {
+      "id": "city-hampton-artcentral-kwanzaa-2026",
+      "title": "Kwanzaa Celebration",
+      "org": "Art Central Gallery Phoebus",
+      "chapter": "Listed on the City of Hampton calendar",
+      "region": "Peninsula",
+      "start": "2026-12-26",
+      "end": "2026-12-26",
+      "time": "2:00 to 4:30 PM",
+      "venue": "Art Central Gallery Phoebus",
+      "address": "120 E Mellen St, Hampton, VA",
+      "access": "Public",
+      "cost": "$5 suggested donation; children free",
+      "status": "Confirmed",
+      "note": "Kwanzaa program with African music and drumming, poetry and spoken word honoring the seven principles; children can make a paper kinara.",
+      "source_url": "https://calendar.hampton.gov/hamptonva/260238015",
+      "source_label": "calendar.hampton.gov",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-rva-kwanzaa-fest-2026",
+      "title": "Capital City Kwanzaa Festival",
+      "org": "Elegba Folklore Society",
+      "chapter": "",
+      "region": "Richmond",
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "time": "Time from the host",
+      "venue": "Greater Richmond Convention Center",
+      "address": "403 N 3rd St, Richmond, VA",
+      "access": "Public",
+      "cost": "",
+      "status": "Check with host",
+      "note": "Richmond's annual Kwanzaa festival. A 2026 holiday guide lists it for Sunday, December 27 at the Convention Center; the host and hours rest on past years, so confirm with the Elegba Folklore Society.",
+      "source_url": "https://kissrichmond.com/4467242/holiday-events-richmond-va-december-2026/",
+      "source_label": "Kiss 104.7 Richmond holiday guide",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-portsmouth-kwanzaa-2026",
+      "title": "Kwanzaa Celebration",
+      "org": "Portsmouth Parks and Recreation",
+      "chapter": "",
+      "region": "Southside",
+      "start": "2026-12-28",
+      "end": "2026-12-28",
+      "time": "1:30 to 3:30 PM",
+      "venue": "Neighborhood Facility Rec Center",
+      "address": "900 Elm Ave, Portsmouth, VA",
+      "access": "Public",
+      "cost": "Free",
+      "status": "Confirmed",
+      "note": "Free, all-ages Kwanzaa celebration honoring African heritage, community and family.",
+      "source_url": "https://portsvaevents.com/event/kwanzaa-celebration/",
+      "source_label": "portsvaevents.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "city-norfolk-npl-kwanzaa-2026",
+      "title": "Kwanzaa Celebration at Blyden Branch Library",
+      "org": "Norfolk Public Library",
+      "chapter": "Blyden Branch",
+      "region": "Southside",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "time": "4:30 to 5:45 PM",
+      "venue": "Blyden Branch Library, Meeting Room",
+      "address": "897 E Princess Anne Rd, Norfolk, VA",
+      "access": "Public",
+      "cost": "",
+      "status": "Confirmed",
+      "note": "Family program built around the seven principles of Kwanzaa. The library also lists a second session on Thursday, December 31; check the library calendar for its time.",
+      "source_url": "https://norfolk.libcal.com/event/16969669",
+      "source_label": "norfolk.libcal.com",
+      "category": [
+        "City"
+      ]
+    },
+    {
+      "id": "vet-vwm-lia-2027-02-11",
+      "title": "Leadership in America: Courage, Advocacy & Connection",
+      "org": "Virginia War Memorial",
+      "chapter": "with Jamie Galanti and Colleen Shine",
+      "region": "Richmond",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "time": "6:00 PM",
+      "venue": "",
+      "address": "Richmond, VA",
+      "access": "Public",
+      "cost": "$25 general admission; $10 active duty military",
+      "status": "Confirmed",
+      "note": "Conversation with Jamie Galanti and Colleen Shine, moderated by CBS 6's Greg McQuade. Tickets go on sale the week of December 21; confirm the venue with the host.",
+      "source_url": "https://vawarmemorial.org/LIA/",
+      "source_label": "vawarmemorial.org",
+      "category": [
+        "Veterans"
       ]
     }
   ]
